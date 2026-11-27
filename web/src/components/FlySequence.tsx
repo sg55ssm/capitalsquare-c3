@@ -58,6 +58,7 @@ export function FlySequence() {
       cB = getImage(ASSETS.cloudB),
       aerial = getImage(ASSETS.aerial),
       day = getImage(ASSETS.cam3day),
+      why = getImage(ASSETS.why),
       facade = getImage(ASSETS.facade)
 
     function draw(p: number) {
@@ -66,7 +67,7 @@ export function FlySequence() {
       if (root.current) root.current.dataset.theme = p < 0.12 ? 'light' : 'dark'
       ctx.clearRect(0, 0, W, H)
       // 1. flycam toàn cảnh, zoom vào cụm dự án
-      drawCover(ctx, aerial, W, H, lerp(1.0, 2.3, seg(p, 0.02, 0.74)), 0.46, 0.58)
+      drawCover(ctx, aerial, W, H, lerp(1.0, 2.3, seg(p, 0.02, 0.62)), 0.46, 0.58)
       // sương mù độ cao
       const haze = 0.75 * (1 - seg(p, 0.05, 0.42))
       if (haze > 0) {
@@ -79,11 +80,14 @@ export function FlySequence() {
       drawCover(ctx, cB, W, H, 1.15 + 7 * t * t, 0.45, 0.55, 1 - seg(p, 0.04, 0.3))
       drawCover(ctx, cA, W, H, 1.6 + 9 * t, 0.6, 0.4, 0.9 * (1 - seg(p, 0.02, 0.2)))
       // 3. phối cảnh ban ngày bên sông
-      const d = seg(p, 0.7, 0.84)
-      if (d > 0) drawCover(ctx, day, W, H, lerp(1.35, 1.0, seg(p, 0.7, 1)), 0.45, 0.48, d)
+      const d = seg(p, 0.58, 0.68)
+      if (d > 0) drawCover(ctx, day, W, H, lerp(1.3, 1.06, seg(p, 0.58, 0.78)), 0.45, 0.48, d)
+      // 3b. "Vì sao Đà Nẵng?" — nhìn ra biển và bán đảo Sơn Trà
+      const wv = seg(p, 0.72, 0.79)
+      if (wv > 0) drawCover(ctx, why, W, H, lerp(1.14, 1.0, seg(p, 0.72, 0.92)), 0.5, 0.45, wv)
       // 4. tiến vào tòa C3 — khung cuối trùng với ảnh ở phần "Khám phá căn hộ"
-      const f = seg(p, 0.86, 0.96)
-      if (f > 0) drawCover(ctx, facade, W, H, lerp(1.18, 1.0, seg(p, 0.86, 1)), 0.5, 0.5, f)
+      const f = seg(p, 0.9, 0.97)
+      if (f > 0) drawCover(ctx, facade, W, H, lerp(1.12, 1.0, seg(p, 0.9, 1)), 0.5, 0.5, f)
       // vignette nhẹ
       const g = ctx.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.35, W / 2, H / 2, Math.max(W, H) * 0.75)
       g.addColorStop(0, 'rgba(9,12,16,0)')
@@ -91,7 +95,7 @@ export function FlySequence() {
       ctx.fillStyle = g
       ctx.fillRect(0, 0, W, H)
       // nền tối bên trái cho đoạn "Vì sao Đà Nẵng?"
-      const w = seg(p, 0.84, 0.94)
+      const w = band(p, 0.74, 0.91, 0.04)
       if (w > 0) {
         const lg = ctx.createLinearGradient(0, 0, W * 0.6, 0)
         lg.addColorStop(0, `rgba(9,12,16,${0.72 * w})`)
@@ -108,8 +112,8 @@ export function FlySequence() {
         el.style.visibility = o > 0.01 ? 'visible' : 'hidden'
       }
       set('intro', 1 - seg(p, 0.03, 0.1), -60 * seg(p, 0.03, 0.1))
-      set('rise', band(p, 0.36, 0.62), 40 * (1 - seg(p, 0.36, 0.44)) - 40 * seg(p, 0.56, 0.62))
-      set('why', seg(p, 0.86, 0.94), 40 * (1 - seg(p, 0.86, 0.94)))
+      set('rise', band(p, 0.32, 0.56), 40 * (1 - seg(p, 0.32, 0.4)) - 40 * seg(p, 0.5, 0.56))
+      set('why', band(p, 0.76, 0.9, 0.04), 40 * (1 - seg(p, 0.76, 0.8)) - 30 * seg(p, 0.86, 0.9))
     }
 
     resize()
@@ -118,7 +122,7 @@ export function FlySequence() {
     const st = ScrollTrigger.create({
       trigger: root.current,
       start: 'top top',
-      end: reduce ? '+=100%' : '+=520%',
+      end: reduce ? '+=100%' : '+=600%',
       pin: true,
       scrub: reduce ? false : 0.5,
       onUpdate: (s) => draw(s.progress),

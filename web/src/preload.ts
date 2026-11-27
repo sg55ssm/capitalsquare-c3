@@ -4,6 +4,7 @@ export const ASSETS = {
   sky: '/seq/sky-day.webp',
   aerial: '/img/aerial.webp',
   cam3day: '/img/cam3day.webp',
+  why: '/img/why-danang.webp',
   facade: '/img/c3-facade.webp',
 }
 
