@@ -1,8 +1,8 @@
 name: Deploy web lên GitHub Pages
 
+# Tạm chỉ chạy tay: tài khoản đang bị khóa GitHub Actions do lỗi thanh toán.
+# Hiện deploy bằng `cd web && npm run deploy` (đẩy bản build lên nhánh gh-pages).
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:

@@ -10,6 +10,13 @@ npm run dev      # http://localhost:5173
 npm run build    # xuất ra dist/ (hosting tĩnh: Cloudflare Pages / Vercel)
 ```
 
+## Đăng lên mạng
+
+- Repo: https://github.com/sg55ssm/capitalsquare-c3 (công khai)
+- Tên miền: https://capitalsquare.sg55ssm.com (GitHub Pages, nhánh `gh-pages`)
+- Cập nhật web: `cd web && npm run deploy` (build trên máy rồi đẩy lên `gh-pages`).
+- DNS (Cloudflare): bản ghi `CNAME capitalsquare → sg55ssm.github.io`, tắt proxy (DNS only).
+
 ## Cấu trúc
 
 | Phần | File | Trạng thái |
