@@ -1,0 +1,1381 @@
+{
+  "schemaVersion": "0.1.0",
+  "project": {
+    "name": "Capital Square Đà Nẵng",
+    "tower": "C3",
+    "frontage": "Mặt tiền Trần Hưng Đạo, hướng sông Hàn",
+    "source": "CS2_C3_MBDH (1).pdf (3 trang)",
+    "disclaimer": "Thông số tại bản vẽ là tương đối. Thông số chính thức theo văn bản ký kết giữa CĐT và khách hàng.",
+    "masterPlanName": "Tower 2.3",
+    "masterPlanFacts": {
+      "floors": 26,
+      "units": 207,
+      "footprintM2": 1445,
+      "source": "IMG_20261121_204134.jpg"
+    }
+  },
+  "areaUnits": {
+    "netArea": "m² thông thủy",
+    "grossArea": "m² tim tường"
+  },
+  "orientationNote": "Bản vẽ: mũi tên B (Bắc) hướng lên. Dãy trên (06…10) ở phía bắc, dãy dưới (05…01) ở phía nam. Đầu căn 06/05 ở phía tây (gần Trần Hưng Đạo – sông Hàn). CẦN XÁC NHẬN với CĐT.",
+  "unverified": [
+    "Không có tầng 13 (thay bằng 12A)",
+    "Trạng thái căn chưa có (chờ bảng hàng)",
+    "Hướng view từng căn cần xác nhận",
+    "Tầng 26: chưa có bản vẽ. Bản vẽ hiện có cho 193 căn, master plan ghi 207 căn → thiếu 14 căn (tầng 26? căn thương mại ở khối đế?)"
+  ],
+  "floorplates": [
+    {
+      "id": "fp-t05-09",
+      "label": "Tầng 5–9",
+      "levels": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "image": "assets/c3/mb-c3-t05-09.png",
+      "units": [
+        {
+          "code": "C3-06",
+          "type": "1BR",
+          "netArea": 47.43,
+          "grossArea": 52.5,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-06A",
+          "type": "1BR",
+          "netArea": 45.01,
+          "grossArea": 48.54,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-08",
+          "type": "2BR",
+          "netArea": 66.15,
+          "grossArea": 71.65,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-09",
+          "type": "2BR",
+          "netArea": 65.93,
+          "grossArea": 71.57,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-10",
+          "type": "2BR+1",
+          "netArea": 78.39,
+          "grossArea": 85.08,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-05",
+          "type": "2BR",
+          "netArea": 72.26,
+          "grossArea": 77.93,
+          "row": "nam"
+        },
+        {
+          "code": "C3-03A",
+          "type": "1BR",
+          "netArea": 46.12,
+          "grossArea": 49.96,
+          "row": "nam"
+        },
+        {
+          "code": "C3-03",
+          "type": "2BR",
+          "netArea": 65.82,
+          "grossArea": 71.55,
+          "row": "nam"
+        },
+        {
+          "code": "C3-02",
+          "type": "2BR",
+          "netArea": 65.82,
+          "grossArea": 71.39,
+          "row": "nam"
+        },
+        {
+          "code": "C3-01",
+          "type": "2BR+1",
+          "netArea": 78.45,
+          "grossArea": 85.08,
+          "row": "nam"
+        }
+      ]
+    },
+    {
+      "id": "fp-t10-25",
+      "label": "Tầng 10–12, 14–25",
+      "levels": [
+        "10",
+        "11",
+        "12",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25"
+      ],
+      "image": "assets/c3/mb-c3-t10-12-14-25.png",
+      "units": [
+        {
+          "code": "C3-06",
+          "type": "1BR",
+          "netArea": 47.43,
+          "grossArea": 52.5,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-06A",
+          "type": "1BR",
+          "netArea": 45.01,
+          "grossArea": 48.54,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-08",
+          "type": "2BR",
+          "netArea": 66.15,
+          "grossArea": 71.65,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-09",
+          "type": "2BR",
+          "netArea": 65.93,
+          "grossArea": 71.57,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-10",
+          "type": "2BR+1",
+          "netArea": 78.39,
+          "grossArea": 85.08,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-05",
+          "type": "3BR",
+          "netArea": 119.71,
+          "grossArea": 127.94,
+          "row": "nam"
+        },
+        {
+          "code": "C3-03",
+          "type": "2BR",
+          "netArea": 65.82,
+          "grossArea": 71.55,
+          "row": "nam"
+        },
+        {
+          "code": "C3-02",
+          "type": "2BR",
+          "netArea": 65.82,
+          "grossArea": 71.39,
+          "row": "nam"
+        },
+        {
+          "code": "C3-01",
+          "type": "2BR+1",
+          "netArea": 78.45,
+          "grossArea": 85.08,
+          "row": "nam"
+        }
+      ],
+      "notes": "Căn 05 và 03A của tầng 5–9 gộp thành căn 3BR C3-05"
+    },
+    {
+      "id": "fp-t12a",
+      "label": "Tầng 12A",
+      "levels": [
+        "12A"
+      ],
+      "image": "assets/c3/mb-c3-t12a.png",
+      "units": [
+        {
+          "code": "C3-06",
+          "type": "1BR",
+          "netArea": 47.43,
+          "grossArea": 52.5,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-06A",
+          "type": "1BR",
+          "netArea": 45.01,
+          "grossArea": 48.54,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-08",
+          "type": "2BR",
+          "netArea": 66.15,
+          "grossArea": 71.65,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-09",
+          "type": "2BR",
+          "netArea": 65.93,
+          "grossArea": 71.57,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-10",
+          "type": "2BR+1",
+          "netArea": 78.39,
+          "grossArea": 85.08,
+          "row": "bắc"
+        },
+        {
+          "code": "C3-05",
+          "type": "3BR",
+          "netArea": 119.71,
+          "grossArea": 127.94,
+          "row": "nam"
+        },
+        {
+          "code": "C3-02",
+          "type": "2BR",
+          "netArea": 65.82,
+          "grossArea": 71.39,
+          "row": "nam"
+        },
+        {
+          "code": "C3-01",
+          "type": "2BR+1",
+          "netArea": 78.45,
+          "grossArea": 85.08,
+          "row": "nam"
+        }
+      ],
+      "nonSale": [
+        {
+          "position": "03",
+          "label": "Diện tích sử dụng riêng của CĐT",
+          "netArea": 65.82,
+          "grossArea": 71.55
+        }
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "level": "5",
+      "floorplateId": "fp-t05-09",
+      "units": [
+        {
+          "id": "C3-06-T5",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T5",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T5",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T5",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T5",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T5",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03A-T5",
+          "code": "C3-03A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T5",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T5",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T5",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "6",
+      "floorplateId": "fp-t05-09",
+      "units": [
+        {
+          "id": "C3-06-T6",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T6",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T6",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T6",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T6",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T6",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03A-T6",
+          "code": "C3-03A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T6",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T6",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T6",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "7",
+      "floorplateId": "fp-t05-09",
+      "units": [
+        {
+          "id": "C3-06-T7",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T7",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T7",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T7",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T7",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T7",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03A-T7",
+          "code": "C3-03A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T7",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T7",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T7",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "8",
+      "floorplateId": "fp-t05-09",
+      "units": [
+        {
+          "id": "C3-06-T8",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T8",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T8",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T8",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T8",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T8",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03A-T8",
+          "code": "C3-03A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T8",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T8",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T8",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "9",
+      "floorplateId": "fp-t05-09",
+      "units": [
+        {
+          "id": "C3-06-T9",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T9",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T9",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T9",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T9",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T9",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03A-T9",
+          "code": "C3-03A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T9",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T9",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T9",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "10",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T10",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T10",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T10",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T10",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T10",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T10",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T10",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T10",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T10",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "11",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T11",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T11",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T11",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T11",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T11",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T11",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T11",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T11",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T11",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "12",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T12",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T12",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T12",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T12",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T12",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T12",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T12",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T12",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T12",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "14",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T14",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T14",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T14",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T14",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T14",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T14",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T14",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T14",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T14",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "15",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T15",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T15",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T15",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T15",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T15",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T15",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T15",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T15",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T15",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "16",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T16",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T16",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T16",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T16",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T16",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T16",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T16",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T16",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T16",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "17",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T17",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T17",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T17",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T17",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T17",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T17",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T17",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T17",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T17",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "18",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T18",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T18",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T18",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T18",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T18",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T18",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T18",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T18",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T18",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "19",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T19",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T19",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T19",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T19",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T19",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T19",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T19",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T19",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T19",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "20",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T20",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T20",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T20",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T20",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T20",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T20",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T20",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T20",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T20",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "21",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T21",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T21",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T21",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T21",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T21",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T21",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T21",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T21",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T21",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "22",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T22",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T22",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T22",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T22",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T22",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T22",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T22",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T22",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T22",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "23",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T23",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T23",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T23",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T23",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T23",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T23",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T23",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T23",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T23",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "24",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T24",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T24",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T24",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T24",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T24",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T24",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T24",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T24",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T24",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "25",
+      "floorplateId": "fp-t10-25",
+      "units": [
+        {
+          "id": "C3-06-T25",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T25",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T25",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T25",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T25",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T25",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-03-T25",
+          "code": "C3-03",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T25",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T25",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    },
+    {
+      "level": "12A",
+      "floorplateId": "fp-t12a",
+      "units": [
+        {
+          "id": "C3-06-T12A",
+          "code": "C3-06",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-06A-T12A",
+          "code": "C3-06A",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-08-T12A",
+          "code": "C3-08",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-09-T12A",
+          "code": "C3-09",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-10-T12A",
+          "code": "C3-10",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-05-T12A",
+          "code": "C3-05",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-02-T12A",
+          "code": "C3-02",
+          "status": "unknown"
+        },
+        {
+          "id": "C3-01-T12A",
+          "code": "C3-01",
+          "status": "unknown"
+        }
+      ]
+    }
+  ],
+  "nonResidentialLevels": [
+    {
+      "levels": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "use": "Khối đế và tiện ích (giống các tòa khác)",
+      "source": "Xác nhận từ người dùng 27/11/2026"
+    }
+  ]
+}

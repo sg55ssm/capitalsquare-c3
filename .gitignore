@@ -1,0 +1,14 @@
+# phụ thuộc & bản build
+node_modules/
+web/node_modules/
+web/dist/
+*.local
+.env
+.env.*
+!.env.example
+# cấu hình máy cục bộ
+.claude/
+# tư liệu gốc của CĐT (không đưa lên repo công khai)
+*.pdf
+IMG_*.jpg
+assets/
